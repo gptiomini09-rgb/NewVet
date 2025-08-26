@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ООО «НьюВет» – Ветеринарные препараты</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-blue-700 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-3xl font-extrabold tracking-widest bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 via-white to-yellow-400 animate-pulse">ООО «НьюВет»</h1>
+      <button type="button" data-cta class="bg-yellow-400 text-blue-900 font-semibold px-4 py-2 rounded-xl hover:bg-yellow-300 transition transform hover:scale-105 active:scale-95 shadow">
+        Оставить заявку
+      </button>
+    </div>
+  </header>
+
+  <section class="text-center py-16 bg-blue-700 text-white">
+    <h2 class="text-4xl font-bold mb-4">Современные ветеринарные решения</h2>
+    <p class="text-lg mb-6">Для Беларуси и России</p>
+    <button type="button" data-cta class="bg-yellow-400 text-blue-900 font-semibold px-6 py-3 rounded-2xl hover:bg-yellow-300 transition transform hover:scale-105 active:scale-95 shadow-lg">
+      Оставить заявку
+    </button>
+  </section>
+
+  <section class="max-w-6xl mx-auto py-12 px-4" id="about">
+    <h3 class="text-3xl font-bold text-blue-700 mb-6 text-center">О компании</h3>
+    <p class="text-lg text-center max-w-3xl mx-auto">Мы — динамичная компания, поставляющая современные ветеринарные препараты для КРС, свиней и мелких домашних животных. Наш приоритет — качество, скорость доставки и экспертная поддержка для каждого клиента.</p>
+  </section>
+
+  <section class="max-w-6xl mx-auto py-12 px-4" id="catalog">
+    <h3 class="text-3xl font-bold text-blue-700 mb-6 text-center">Каталог продукции</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white shadow-md rounded-2xl p-6 hover:shadow-lg transition text-center">
+        <img src="images/avarilin.jpg" alt="Аварилин" class="mx-auto mb-4 rounded-xl w-full h-40 object-cover">
+        <h4 class="text-xl font-semibold mb-2 text-blue-700">Аварилин</h4>
+        <p class="text-gray-700 mb-4">Гормональный препарат для синхронизации охоты и повышения репродуктивности КРС.</p>
+        <button type="button" data-product="Аварилин" class="bg-blue-700 text-white px-4 py-2 rounded-xl hover:bg-blue-600 transition transform hover:scale-105 active:scale-95">
+          Запросить цену
+        </button>
+      </div>
+      <div class="bg-white shadow-md rounded-2xl p-6 hover:shadow-lg transition text-center">
+        <img src="images/enzoprost.jpg" alt="Энзопрост-Т" class="mx-auto mb-4 rounded-xl w-full h-40 object-cover">
+        <h4 class="text-xl font-semibold mb-2 text-blue-700">Энзопрост-Т</h4>
+        <p class="text-gray-700 mb-4">Простагландиновый препарат для синхронизации и лечения гинекологических патологий.</p>
+        <button type="button" data-product="Энзопрост-Т" class="bg-blue-700 text-white px-4 py-2 rounded-xl hover:bg-blue-600 transition transform hover:scale-105 active:scale-95">
+          Запросить цену
+        </button>
+      </div>
+      <div class="bg-white shadow-md rounded-2xl p-6 hover:shadow-lg transition text-center">
+        <img src="images/pridelta.jpg" alt="Придельта" class="mx-auto mb-4 rounded-xl w-full h-40 object-cover">
+        <h4 class="text-xl font-semibold mb-2 text-blue-700">Придельта</h4>
+        <p class="text-gray-700 mb-4">Препарат для улучшения репродуктивных показателей и профилактики патологий.</p>
+        <button type="button" data-product="Придельта" class="bg-blue-700 text-white px-4 py-2 rounded-xl hover:bg-blue-600 transition transform hover:scale-105 active:scale-95">
+          Запросить цену
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-blue-50 py-12 px-4">
+    <h3 class="text-3xl font-bold text-blue-700 mb-6 text-center">Наши преимущества</h3>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="cursor-pointer">
+        <div class="rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-1 transition-transform duration-300 p-6 text-center">
+          <svg class="h-12 w-12 mb-4 text-indigo-500 hover:text-indigo-600 transition duration-300 hover:shadow-lg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422A12.083 12.083 0 0112 21.882a12.083 12.083 0 01-6.16-11.304L12 14z" />
+          </svg>
+          <h4 class="text-xl font-bold mb-2">Качество</h4>
+          <p class="text-gray-600">Только сертифицированные препараты от проверенных производителей.</p>
+        </div>
+      </div>
+      <div class="cursor-pointer">
+        <div class="rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-1 transition-transform duration-300 p-6 text-center">
+          <svg class="h-12 w-12 mb-4 text-orange-500 hover:text-orange-600 transition duration-300 hover:shadow-lg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6h13" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 6l-6 6h6v7" />
+          </svg>
+          <h4 class="text-xl font-bold mb-2">Скорость</h4>
+          <p class="text-gray-600">Быстрая доставка и оперативная поддержка клиентов по всей Беларуси.</p>
+        </div>
+      </div>
+      <div class="cursor-pointer">
+        <div class="rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-1 transition-transform duration-300 p-6 text-center">
+          <svg class="h-12 w-12 mb-4 text-green-500 hover:text-green-600 transition duration-300 hover:shadow-lg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+          <h4 class="text-xl font-bold mb-2">Поддержка</h4>
+          <p class="text-gray-600">Консультации и помощь в выборе препаратов для любых задач.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto py-12 px-4 text-center" id="contact">
+    <h3 class="text-3xl font-bold text-blue-700 mb-6">Свяжитесь с нами</h3>
+    <p class="mb-2">Телефон: <a href="tel:+375336509525" class="text-blue-700 font-semibold">+375 (33) 650-95-25</a></p>
+    <p class="mb-2">E-mail: <a href="mailto:newvet23@mail.ru" class="text-blue-700 font-semibold">newvet23@mail.ru</a></p>
+    <p class="mb-6">Telegram/WhatsApp: +375 (33) 650-95-25</p>
+    <a href="mailto:newvet23@mail.ru?subject=Заявка с сайта НьюВет" class="inline-block bg-yellow-400 text-blue-900 font-semibold px-6 py-3 rounded-2xl hover:bg-yellow-300 transition transform hover:scale-105 active:scale-95 shadow">Оставить заявку</a>
+  </section>
+
+  <footer class="bg-blue-700 text-white text-center py-4">
+    <p>© 2025 ООО «НьюВет». Все права защищены.</p>
+  </footer>
+</body>
+</html>
